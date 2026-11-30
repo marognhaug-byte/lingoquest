@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "LingoQuest",
+  "short_name": "LingoQuest",
+  "lang": "nb",
+  "description": "Lær språk gjennom korte eventyr.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102b32",
+  "theme_color": "#102c32",
+  "icons": [
+    {"src": "grafikk/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "grafikk/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

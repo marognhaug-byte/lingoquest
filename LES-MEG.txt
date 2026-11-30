@@ -1,0 +1,31 @@
+LINGOQUEST 8.1.0
+
+PAKK UT OG START
+Pakk ut hele ZIP-filen. Åpne index.html i en vanlig nettleser på PC/Mac.
+For en lengre test på iPhone, se IPHONE-OG-OPPDATERING.md.
+
+HVA ER NYTT?
+- Kartbakgrunnen skifter når språknivået endres og for hver tredje fullførte økt.
+  Du kan alltid bla gjennom illustrasjonene under Alle landskap.
+- XP-boden har seks valgfrie premier. XP til bruk og totalt opptjent XP vises
+  separat. Kjøpet trekkes på språksporet du bruker. Premier er felles for profilen.
+- Bonusspill åpner ved stopp 3, 6 og 9. Betal med XP hvis du vil spille tidligere.
+  Første seier gir bonus-XP. Spillene kan spilles flere ganger.
+- Dialoger lar deg svare høyt eller skrive fritt. Velg retning for neste replikk.
+  Eksempler er tilgjengelige underveis. Egen tekst vurderes av spilleren og lagres ikke.
+- Tren > Fagengelsk B2–C2 på det engelske språksporet har 295 fagtermer,
+  295 brukseksempler og 24 arbeidsoppgaver over åtte fagområder.
+- Profil > Sikkerhetskopi eksporterer progresjon, XP-kjøp, bonusspill og
+  historikk fra fagengelsk. Tidligere sikkerhetskopier kan også importeres.
+
+STEMMER
+Velg uttalevariant, stemme og tempo under Profil. Tilgjengelige stemmer styres
+av enheten og nettleseren. Talegjenkjenning kan kreve nett og tillatelse.
+Du kan spille dialoger og øve på egne replikker uten mikrofon.
+
+FREMGANG
+Ved oppdatering på samme nettadresse gjenbrukes appens lokale fremgang.
+Ved bytte av nettadresse, telefon eller nettleser bruk Profil > Sikkerhetskopi.
+Appen har ingen konto, reklame, abonnement eller påkrevd API-nøkkel.
+
+Se IPHONE-OG-OPPDATERING.md og TESTRAPPORT.md for detaljer.
